@@ -10,3 +10,5 @@ Version 1.0.0 (2026-12-24): first release.
   and `rr2 controls` reproduce the stored output.
 - README.md, LICENSE.md, CITATION.cff, .zenodo.json, SHA256SUMS: release files.
 No Lean process was run; nothing in this repository is machine-checked.
+
+v1.0.0 DOI record (follow-up commit, no change to the paper): version DOI 10.5281/zenodo.25606018, concept DOI 10.5281/zenodo.25606017.
