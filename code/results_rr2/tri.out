@@ -1,0 +1,4 @@
+N=100 candidates=7292 bad(ML<1/3)=1935 N*P=1.19666
+N=300 candidates=66875 bad(ML<1/3)=17177 N*P=1.15667
+N=600 candidates=268750 bad(ML<1/3)=68230 N*P=1.14287
+N=1000 candidates=747917 bad(ML<1/3)=188862 N*P=1.13658

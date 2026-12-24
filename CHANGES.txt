@@ -1,0 +1,12 @@
+Version 1.0.0 (2026-12-24): first release.
+- paper/paper.tex, paper/paper.pdf: the paper "Rates for random lonely runners" (13 pages). paper.pdf was recompiled with latexmk from the
+  shipped paper.tex (no warnings, no overfull or underfull boxes, no undefined references, no suppression of box warnings). Against the
+  working draft, paper.tex differs in wording only: the date line (the word "(draft)" removed); the Disclosure section (the
+  parenthetical list of three internal referee-pass labels removed; the text still says that three referee passes were made); and
+  the word "seat" replaced by "instance" in two places (Section 8 and the Disclosure).
+- code/: the Rust programs testsa.rs, rr2.rs, ml_standard.rs, the result tables results_testsa/ and results_rr2/, and code/README.md,
+  as in the working draft, except that internal job labels in comment lines of testsa.rs (line 1 and three section markers) and
+  rr2.rs (line 1) were replaced by plain comments; no code line changed. Both programs were rebuilt with rustc -O, and `rr2 stab`
+  and `rr2 controls` reproduce the stored output.
+- README.md, LICENSE.md, CITATION.cff, .zenodo.json, SHA256SUMS: release files.
+No Lean process was run; nothing in this repository is machine-checked.

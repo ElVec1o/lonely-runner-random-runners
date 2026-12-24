@@ -1,0 +1,5 @@
+n=4 N=50 ML<1/5: count=0 N*P=0.00000 N^2*P=0.00000 off-relation(|k|1<=7) count=0
+n=4 N=50 ML<13/50: count=1445 N*P=0.31372 N^2*P=15.68606 off-relation(|k|1<=7) count=0
+n=4 N=50 ML<3/10: count=6180 N*P=1.34173 N^2*P=67.08641 off-relation(|k|1<=7) count=0
+n=4 N=50 ML<1/4: count=416 N*P=0.09032 N^2*P=4.51585 off-relation(|k|1<=7) count=0
+n=4 N=50 ML<7/20: count=61784 N*P=13.41381 N^2*P=670.69040 off-relation(|k|1<=7) count=0
